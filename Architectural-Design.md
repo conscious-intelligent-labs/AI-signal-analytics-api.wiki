@@ -9,6 +9,8 @@
 * Redis Cache
 * PostgreSQL Database
 * RabbitMQ
+* Java 13
+* Angular 8+
 
 ## Requirements
 
