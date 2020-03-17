@@ -12,7 +12,7 @@
 
 System:
 * How often do the system query the harmonic pattern API
-* Check to see if the patter is successful or not
+* Check to see if the pattern is successful or not
 * Determine a TP and SL based on certain market conditions (patterns, Indicators, news)
 
 Symbol/Pair (SP):
