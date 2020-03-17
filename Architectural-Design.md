@@ -2,7 +2,7 @@
 
 ## Design
 
-![Design Diagram](https://photos.app.goo.gl/gXC1wQS91JQxC5KK7)
+![Design Diagram](http://www.whaleofhope.org/wp-content/uploads/AI_Signal_Diagram.png)
 
 ## Dependencies
 
