@@ -6,7 +6,9 @@
 
 ## Dependencies
 
-
+* Redis Cache
+* PostgreSQL Database
+* RabbitMQ
 
 ## Requirements
 
