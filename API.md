@@ -1,11 +1,11 @@
 # API Methods
-
+``
 ## **Name:** getnotifications   
 ### **Description:** Gets all the latest notifications.
 ### **Method:** GET
 ### **URL** /sa/getnotifications
 ### **Return** application/json
-
+``
 ## **Name:** getsupportandresistance   
 ### **Description:** Get the technical Indicators for a symbol.
 ### **Method:** GET
