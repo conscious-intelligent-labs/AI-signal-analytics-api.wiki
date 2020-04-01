@@ -16,8 +16,8 @@
 * Track which country or currency
 
 ## Technical Indicators
-Each symbol track all technical indicators for time frames: 5m, 15m, 30m, 1hr, 4hr
+* Each symbol track all technical indicators for time frames: 5m, 15m, 30m, 1hr, 4hr
 
 ## Candles
-Each symbol track HLOC for time frames: 5m, 15m, 30m, 1hr, 4hr
-Each symbol track HiofD, and LofDay, last 24hrs and last 12hrs
+* Each symbol track HLOC for time frames: 5m, 15m, 30m, 1hr, 4hr
+* Each symbol track HiofD, and LofDay, last 24hrs and last 12hrs
