@@ -2,7 +2,7 @@
 
 ## Design
 
-![Design Diagram](http://www.whaleofhope.org/wp-content/uploads/AI_Signal_Diagram.png)
+![Design Diagram](https://github.com/conscious-intelligent-labs/AI-signal-analytics-api/issues/5#issue-592307036)
 
 ## Dependencies
 
