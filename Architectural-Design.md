@@ -2,7 +2,7 @@
 
 ## Design
 
-![Design Diagram](https://github.com/conscious-intelligent-labs/AI-signal-analytics-api/issues/5#issue-592307036)
+![Design Diagram](https://user-images.githubusercontent.com/9958330/78203355-5d56bc00-745c-11ea-855f-71db3661f89e.png)
 
 ## Dependencies
 
